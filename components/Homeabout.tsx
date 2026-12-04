@@ -38,10 +38,10 @@ export default function AboutUs(props: AboutUsProps) {
         whileInView={{ opacity: 1, scale: 1, x: 0 }}
         viewport={{ once: true, amount: 0.2 }}
         transition={{ duration: 1.1, ease }}
-        className="absolute left-[-100px] top-10 h-[500px] w-[500px] rounded-full bg-[#fff6f6]"
+        className="pointer-events-none absolute left-[-100px] top-10 size-[300px] rounded-full bg-[#fff6f6] sm:size-[500px]"
       />
 
-      <div className="relative mx-auto grid max-w-[1240px] items-center gap-12 px-6 sm:px-10 lg:grid-cols-2 lg:gap-16 lg:px-0">
+      <div className="relative mx-auto grid max-w-[1240px] items-center gap-10 px-5 min-[380px]:px-6 sm:gap-12 sm:px-10 lg:grid-cols-2 lg:gap-16 lg:px-8 xl:px-0">
 
         {/* ================= LEFT IMAGE ================= */}
         <motion.div
@@ -58,7 +58,7 @@ export default function AboutUs(props: AboutUsProps) {
             whileInView={{ opacity: 1, scale: 1 }}
             viewport={{ once: true, amount: 0.25 }}
             transition={{ duration: 1.2, delay: 0.15, ease }}
-            className="absolute -left-8 top-[-50px] -z-0 h-[500px] w-[500px] rounded-full bg-[#fff8f8]"
+            className="pointer-events-none absolute -left-8 top-[-50px] z-0 hidden size-[500px] rounded-full bg-[#fff8f8] lg:block"
           />
 
           {/* Image */}
@@ -84,7 +84,7 @@ export default function AboutUs(props: AboutUsProps) {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.25 }}
             transition={{ duration: 0.8, delay: 0.5, ease }}
-            className="absolute bottom-8 left-5 z-20 flex items-center gap-4 rounded-[18px] bg-white px-5 py-4 shadow-[0_10px_35px_rgba(0,0,0,0.15)] sm:bottom-10 sm:left-8 sm:px-6"
+            className="absolute bottom-4 left-4 z-20 flex items-center gap-3 rounded-[18px] bg-white px-4 py-3 sm:gap-4 sm:py-4 shadow-[0_10px_35px_rgba(0,0,0,0.15)] sm:bottom-10 sm:left-8 sm:px-6"
           >
 
             {/* Avatars */}
@@ -114,7 +114,7 @@ export default function AboutUs(props: AboutUsProps) {
                 whileInView={{ opacity: 1, x: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.6, delay: 0.8, ease }}
-                className="text-[42px] font-bold leading-none text-[#f21f27] sm:text-4xl"
+                className="text-3xl font-bold leading-none text-[#f21f27] sm:text-4xl"
               >
                 {clientCount}
               </motion.p>
@@ -138,6 +138,7 @@ export default function AboutUs(props: AboutUsProps) {
           whileInView={{ opacity: 1, x: 0 }}
           viewport={{ once: true, amount: 0.25 }}
           transition={{ duration: 1, ease }}
+          className="relative z-10 min-w-0"
         >
 
           {/* Eyebrow */}
@@ -161,7 +162,7 @@ export default function AboutUs(props: AboutUsProps) {
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.8, delay: 0.25, ease }}
-            className="mt-5 text-4xl font-bold leading-[1.05] tracking-tight text-[#101722] sm:text-[42px] lg:text-[42px]"
+            className="mt-5 text-[30px] font-bold leading-[1.1] tracking-tight text-[#101722] min-[380px]:text-4xl sm:text-[42px] sm:leading-[1.05]"
           >
             {title}{" "}
             <span className="block text-[#f21f27]">
